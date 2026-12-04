@@ -1,0 +1,62 @@
+/* MarketAI design tokens: the whole app reads its colours, radii and shadows from here. */
+:root {
+  /* ---- Palette (as specified) ---- */
+  --blue: #315CF5;
+  --purple: #8058E8;
+  --lavender: #E9DFFF;
+  --pink-soft: #F8DDF0;
+  --mint: #21C7A8;
+  --mint-soft: #DDF6EA;
+  --coral: #FF8A45;
+  --coral-soft: #FFE4D5;
+  --sky: #DDEEFF;
+  --butter: #FFF2C9;
+  --pink: #E779B8;
+  --yellow: #E9BD43;
+
+  --bg: #F7F7FC;
+  --card: #FFFFFF;
+  --bg-2: #F0EFF9;
+  --sidebar: #FFFFFF;
+  --border: #E9EAF2;
+
+  --success: #21A675;
+  --warning: #F59E45;
+  --error: #E65B65;
+  --info: #4388E8;
+  --error-soft: #FDE3E6;
+
+  /* ---- Text ----
+     The requested secondary (#778096) and muted (#A0A6B5) greys measure 3.95:1 and 2.44:1
+     against white: below the 4.5:1 needed for small text. They remain available as --palette-*
+     for non-text uses; real text uses the darker AA-safe values below. */
+  --text: #20243C;
+  --text-secondary: #5A6278;
+  --text-muted: #7C849A;          /* only for non-essential detail, never for needed information */
+  --palette-text-secondary: #778096;
+  --palette-text-muted: #A0A6B5;
+
+  /* Status / accent colours used AS TEXT (AA-safe on white and on their soft backgrounds) */
+  --success-text: #12714F;
+  --warning-text: #8F4F06;
+  --error-text: #B92F3B;
+  --info-text: #2257C8;
+  --ai-text: #5B3FC4;
+  --blue-text: #2447D6;
+
+  /* ---- Shape, depth, motion ---- */
+  --radius: 16px;
+  --radius-sm: 10px;
+  --radius-pill: 999px;
+  --shadow-sm: 0 1px 2px rgba(32, 36, 60, 0.05);
+  --shadow-md: 0 6px 20px rgba(32, 36, 60, 0.08);
+  --shadow-lg: 0 16px 40px rgba(32, 36, 60, 0.14);
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --sidebar-w: 230px;
+  --topbar-h: 68px;
+
+  --ai-gradient: linear-gradient(135deg, #8058E8 0%, #315CF5 100%);
+  --ai-soft: linear-gradient(135deg, #F1EBFF 0%, #E4ECFF 100%);
+}
